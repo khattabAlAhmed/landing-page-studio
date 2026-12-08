@@ -15,7 +15,22 @@ Goal: the business's **own** photos, words and facts, so the page looks like the
 
    The script uses the synchronous endpoint (runs up to 5 minutes) and sends the token in a header, never in the URL.
 
-Tell the user the expected cost before runs likely to exceed $1 (large post counts, many images).
+How the dedicated MCP tools behave (check with `fetch-actor-details` if unsure; they change):
+
+- `apify--instagram-profile-scraper` is an HTTP-style tool: `GET /` with `query: {"username": "<handle>"}`, one
+  profile per call, no run in the account. Use it for each handle.
+- `apify--instagram-scraper`, `clockworks--tiktok-profile-scraper`, `compass--crawler-google-places` start a run:
+  they wait at most `waitSecs` (max 45). If the run is still going, poll `get-actor-run` with the run ID, then read
+  the results with `get-dataset-items` (page with `limit`/`offset`) and save them to `.research/<source>.json` so
+  `fetch-assets.mjs` can read them.
+- `clockworks--tiktok-scraper` takes single video URLs; for a business's videos use the profile scraper.
+- `call-actor` for anything without a dedicated tool; set `callOptions.maxTotalChargeUsd` (pay-per-event actors) or
+  `maxItems` (pay-per-result) to cap the cost.
+- The inputs in the table below are the run inputs (for the run-starting tools, `call-actor` and `apify-run.mjs`).
+
+Apify charges per call or per result. Keep limits tight (12 to 40 posts, 30 reviews, 30 images), and tell the user
+the expected cost before anything likely to exceed $1. On the free plan, some fields (more comments, the about
+section) are not returned.
 
 ## Actors and inputs
 
