@@ -45,5 +45,5 @@ add('npx', npx.ok, npx.ok ? `npx ${npx.out}` : 'not found', 'Lighthouse gate and
 const w = Math.max(...rows.map((r) => r.name.length));
 for (const r of rows) console.log(`${r.ok ? 'ok  ' : 'MISS'}  ${r.name.padEnd(w)}  ${r.detail}${r.ok ? '' : `  -> blocks: ${r.blocks}`}`);
 console.log('\nAlso check in this session: the design skills (frontend-design, impeccable, ui-ux-pro-max,'
-  + ' design-taste-frontend) and any GitHub / Vercel / Apify MCP tools.');
+  + ' taste-skill) and any GitHub / Vercel / Apify MCP tools.');
 process.exit(rows.find((r) => !r.ok && r.name.startsWith('Node')) ? 1 : 0);

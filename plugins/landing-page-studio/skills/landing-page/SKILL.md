@@ -28,7 +28,7 @@ These design skills are **required**. Check that each appears in your available 
 | `frontend-design` | frontend-design | The visual direction |
 | `impeccable` | impeccable | Audit, critique and polish passes (`/impeccable ...`) |
 | `ui-ux-pro-max` | ui-ux-pro-max | Palettes, font pairings, styles and stack rules |
-| `design-taste-frontend` | taste-skill | Section rules, real photographs, browser finish gate |
+| `taste-skill` (its file names it `design-taste-frontend`) | taste-skill | Section rules, real photographs, browser finish gate |
 
 If any is missing, stop and give the user the install commands from `references/preflight.md`. Do not continue
 without them.
@@ -77,7 +77,7 @@ Read `references/design.md`. In short:
 3. Present **two distinct directions** to the user in a few lines each (mood, palette, type, signature moment,
    section order) and let them pick or mix. Then write `DESIGN.md` (tokens, type scale, spacing, motion rules,
    section list, both themes when both are on) and treat it as the contract for the build.
-4. Follow `design-taste-frontend` section rules while building.
+4. Follow the Taste skill's section rules while building.
 
 ## Phase 4: Build
 
@@ -100,7 +100,7 @@ Google Business Profile exactly.
 Build the production output and serve it locally, then run, in this order:
 
 1. `/impeccable audit`, then `/impeccable critique`; fix what they raise, then `/impeccable polish`.
-2. The `design-taste-frontend` browser finish gate.
+2. The Taste skill's browser finish gate.
 3. `node scripts/seo-check.mjs --url <local url> --paths <every page, every locale>`: zero errors.
 4. `node scripts/lighthouse-gate.mjs --url <local url> --paths <...> --themes <...> --min 95`: every page, every
    locale, every theme, mobile and desktop, all four categories at 95 or more.

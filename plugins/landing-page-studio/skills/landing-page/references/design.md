@@ -6,7 +6,7 @@ The four design skills do the heavy lifting; this file says how to combine them 
 |---|---|---|
 | Reference search | `ui-ux-pro-max` | Styles, palettes and font pairings for the industry, the audience and the stack. Give it the photos' mood and the brand colours you found. Ask for Arabic-capable fonts when Arabic is a locale. |
 | Direction | `frontend-design` | The visual direction from the brief, research and references: palette, type, layout idea, one signature moment. |
-| Section rules | `design-taste-frontend` | One idea per section, real photographs, plain copy, equal edges, hero entrance and one or two "moments"; its browser checker at the end. |
+| Section rules | `taste-skill` (`design-taste-frontend`) | One idea per section, real photographs, plain copy, equal edges, hero entrance and one or two "moments"; its browser checker at the end. |
 | Review | `impeccable` | `/impeccable audit` and `/impeccable critique` on the built page, then `/impeccable polish`. Use its other commands (typeset, colorize, arrange, animate...) for targeted fixes. |
 
 Only **one** skill sets the direction (frontend-design). The others inform it or check it. If they disagree, the

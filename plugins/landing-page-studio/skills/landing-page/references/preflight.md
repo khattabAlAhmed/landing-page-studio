@@ -5,8 +5,8 @@ Then check the things only you can see: which skills and MCP tools this session 
 
 ## 1. Required design skills
 
-Look in your available skills for `frontend-design`, `impeccable`, `ui-ux-pro-max` and `design-taste-frontend`
-(plugin names may prefix them, e.g. `impeccable:impeccable`). Installing Landing Page Studio from its marketplace
+Look in your available skills for `frontend-design`, `impeccable`, `ui-ux-pro-max` and `taste-skill` (also shown
+as `design-taste-frontend`; plugin names may prefix them, e.g. `impeccable:impeccable`). Installing Landing Page Studio from its marketplace
 installs all four as dependencies; if one is missing, the user installs it with:
 
 ```
