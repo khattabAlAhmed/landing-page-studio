@@ -10,7 +10,7 @@ as `design-taste-frontend`; plugin names may prefix them, e.g. `impeccable:impec
 installs all four as dependencies; if one is missing, the user installs it with:
 
 ```
-/plugin marketplace add <owner>/landing-page-studio
+/plugin marketplace add khattabAlAhmed/landing-page-studio
 /plugin install frontend-design@landing-page-studio
 /plugin install impeccable@landing-page-studio
 /plugin install ui-ux-pro-max@landing-page-studio

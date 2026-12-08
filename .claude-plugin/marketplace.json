@@ -3,7 +3,8 @@
   "name": "landing-page-studio",
   "description": "Landing Page Studio and the design plugins it builds with: frontend-design, Impeccable, UI/UX Pro Max and Taste Skill.",
   "owner": {
-    "name": "Landing Page Studio"
+    "name": "khattabAlAhmed",
+    "url": "https://github.com/khattabAlAhmed"
   },
   "plugins": [
     {
@@ -16,7 +17,9 @@
       "name": "frontend-design",
       "description": "Anthropic's frontend-design skill: a distinctive visual direction instead of templated defaults.",
       "category": "design",
-      "author": { "name": "Anthropic" },
+      "author": {
+        "name": "Anthropic"
+      },
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/anthropics/claude-plugins-official.git",
@@ -30,7 +33,9 @@
       "name": "impeccable",
       "description": "Paul Bakaus's Impeccable: design vocabulary, 24 commands (/impeccable audit, critique, polish...) and anti-pattern detection.",
       "category": "design",
-      "author": { "name": "Paul Bakaus" },
+      "author": {
+        "name": "Paul Bakaus"
+      },
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/pbakaus/impeccable.git",
@@ -44,7 +49,9 @@
       "name": "ui-ux-pro-max",
       "description": "UI/UX Pro Max: searchable styles, palettes, font pairings and UX rules per stack.",
       "category": "design",
-      "author": { "name": "nextlevelbuilder" },
+      "author": {
+        "name": "nextlevelbuilder"
+      },
       "source": {
         "source": "url",
         "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
@@ -56,13 +63,17 @@
       "name": "taste-skill",
       "description": "Taste Skill: anti-slop company websites with real photographs, checked in a real browser.",
       "category": "design",
-      "author": { "name": "leonxlnx" },
+      "author": {
+        "name": "leonxlnx"
+      },
       "source": {
         "source": "url",
         "url": "https://github.com/Leonxlnx/taste-skill.git",
         "sha": "952435f63acece7d2fcb4b4d3c1786c1c43603e0"
       },
-      "skills": ["./skills/taste-skill"],
+      "skills": [
+        "./skills/taste-skill"
+      ],
       "strict": false,
       "license": "MIT",
       "homepage": "https://github.com/Leonxlnx/taste-skill"

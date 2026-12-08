@@ -22,7 +22,7 @@ A Claude Code plugin that builds a client's landing page from the first question
 In Claude Code:
 
 ```
-/plugin marketplace add <owner>/landing-page-studio
+/plugin marketplace add khattabAlAhmed/landing-page-studio
 /plugin install landing-page-studio@landing-page-studio
 ```
 
