@@ -1,0 +1,71 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "landing-page-studio",
+  "description": "Landing Page Studio and the design plugins it builds with: frontend-design, Impeccable, UI/UX Pro Max and Taste Skill.",
+  "owner": {
+    "name": "Landing Page Studio"
+  },
+  "plugins": [
+    {
+      "name": "landing-page-studio",
+      "description": "Builds a client landing page from interview to demo link: business intake, Instagram/TikTok/Maps assets via Apify, distinctive design, Astro/Next.js/HTML with an optional CMS (Vercel Blob or Sanity), Arabic/English and light/dark, SEO and AI-search ready, Lighthouse 95+ in every category, a GitHub repo with a PR, and a Vercel demo link.",
+      "source": "./plugins/landing-page-studio",
+      "category": "design"
+    },
+    {
+      "name": "frontend-design",
+      "description": "Anthropic's frontend-design skill: a distinctive visual direction instead of templated defaults.",
+      "category": "design",
+      "author": { "name": "Anthropic" },
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/claude-plugins-official.git",
+        "path": "plugins/frontend-design",
+        "ref": "main",
+        "sha": "c089d18a459b7dbe7f9bef0b72051eff412c5f80"
+      },
+      "homepage": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/frontend-design"
+    },
+    {
+      "name": "impeccable",
+      "description": "Paul Bakaus's Impeccable: design vocabulary, 24 commands (/impeccable audit, critique, polish...) and anti-pattern detection.",
+      "category": "design",
+      "author": { "name": "Paul Bakaus" },
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/pbakaus/impeccable.git",
+        "path": "plugin",
+        "ref": "main",
+        "sha": "ad1290b19b57d041fdf090c9bee0cdfd4fce32a3"
+      },
+      "homepage": "https://impeccable.style"
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "description": "UI/UX Pro Max: searchable styles, palettes, font pairings and UX rules per stack.",
+      "category": "design",
+      "author": { "name": "nextlevelbuilder" },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
+        "sha": "dcb7d30481a199b2c34d8b55316a2e5b44c6fcc7"
+      },
+      "homepage": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+    },
+    {
+      "name": "taste-skill",
+      "description": "Taste Skill: anti-slop company websites with real photographs, checked in a real browser.",
+      "category": "design",
+      "author": { "name": "leonxlnx" },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Leonxlnx/taste-skill.git",
+        "sha": "952435f63acece7d2fcb4b4d3c1786c1c43603e0"
+      },
+      "skills": ["./skills/taste-skill"],
+      "strict": false,
+      "license": "MIT",
+      "homepage": "https://github.com/Leonxlnx/taste-skill"
+    }
+  ]
+}

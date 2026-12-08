@@ -1,0 +1,23 @@
+# [Business name] ([اسم النشاط])
+
+> [One paragraph: what the business is, what it offers, where it is (district, city, Saudi Arabia), who it serves,
+> and how to book or order.]
+
+## Services
+- [Service one]: [one line]
+- [Service two]: [one line]
+- [Service three]: [one line]
+
+## Location and hours
+- Address: [street, district, city], Saudi Arabia
+- Hours: [Saturday to Thursday 09:00-22:00]
+- Map: [Google Maps link]
+
+## Contact
+- Phone: +966 50 000 0000
+- WhatsApp: https://wa.me/966500000000
+- Instagram: https://www.instagram.com/[handle]
+
+## Pages
+- [Arabic](https://example.com/): the main page in Arabic
+- [English](https://example.com/en/): the same page in English

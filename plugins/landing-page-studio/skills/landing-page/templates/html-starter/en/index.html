@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[Service] in [City] | [Business name]</title>
+<meta name="description" content="[One sentence answering what the business offers, for whom, where, and why people choose it. 70 to 160 characters.]">
+<link rel="canonical" href="https://example.com/en/">
+<link rel="alternate" hreflang="ar" href="https://example.com/">
+<link rel="alternate" hreflang="en" href="https://example.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://example.com/">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#fbfaf7">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#121416">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="[Business name]">
+<meta property="og:title" content="[Business name]: [Service] in [City]">
+<meta property="og:description" content="[Short description for sharing on WhatsApp and social]">
+<meta property="og:url" content="https://example.com/en/">
+<meta property="og:image" content="https://example.com/og.jpg">
+<meta property="og:image:alt" content="[Describe the share image]">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ar_SA">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<script>(function () { var d = document.documentElement, t = null; try { var q = new URLSearchParams(location.search).get('theme'); t = q === 'light' || q === 'dark' ? q : localStorage.getItem('theme'); } catch (e) {} if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'; d.dataset.theme = t; })();</script>
+<link rel="stylesheet" href="/assets/site.css?v=1">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebPage","@id":"https://example.com/en/#webpage","url":"https://example.com/en/","inLanguage":"en","isPartOf":{"@id":"https://example.com/#website"},"about":{"@id":"https://example.com/#business"}},
+{"@type":"LocalBusiness","@id":"https://example.com/#business","name":"[Business name]","alternateName":"[اسم النشاط]","url":"https://example.com/","telephone":"+966500000000","address":{"@type":"PostalAddress","addressLocality":"[City]","addressCountry":"SA"}},
+{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"[A question customers really ask?]","acceptedAnswer":{"@type":"Answer","text":"[An answer in one or two sentences.]"}}]}
+]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/en/">[Business name]</a>
+    <nav class="tools" aria-label="Language and theme">
+      <a href="/" hreflang="ar" lang="ar">العربية</a>
+      <button type="button" id="theme" aria-pressed="false" aria-label="Toggle dark mode">◐</button>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <div class="hero wrap">
+    <h1>[The main promise in the customer's words]</h1>
+    <p>[One sentence on who it is for, what they get and where.]</p>
+    <a class="cta" href="https://wa.me/966500000000">Book on WhatsApp</a>
+  </div>
+  <section aria-labelledby="services-h">
+    <div class="wrap">
+      <h2 id="services-h">[What we do]</h2>
+      <ul class="services">
+        <li><h3>[First service]</h3><p>[A precise detail that sets it apart.]</p></li>
+        <li><h3>[Second service]</h3><p>[A precise detail that sets it apart.]</p></li>
+        <li><h3>[Third service]</h3><p>[A precise detail that sets it apart.]</p></li>
+      </ul>
+    </div>
+  </section>
+  <section class="faq" aria-labelledby="faq-h">
+    <div class="wrap">
+      <h2 id="faq-h">Questions</h2>
+      <details><summary>[A question customers really ask?]</summary><p>[An answer in one or two sentences.]</p></details>
+    </div>
+  </section>
+  <section class="contact" aria-labelledby="contact-h">
+    <div class="wrap">
+      <h2 id="contact-h">Visit us</h2>
+      <p>[District, City] · <bdi dir="ltr">+966 50 000 0000</bdi> · [Opening hours]</p>
+    </div>
+  </section>
+</main>
+<footer class="site"><div class="wrap">© [Business name]</div></footer>
+<div class="sticky-cta"><a class="cta" href="https://wa.me/966500000000">Book on WhatsApp</a></div>
+<script>
+(function(){var b=document.getElementById('theme'),d=document.documentElement;function s(){b.setAttribute('aria-pressed',d.dataset.theme==='dark'?'true':'false')}s();b.addEventListener('click',function(){d.dataset.theme=d.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('theme',d.dataset.theme)}catch(e){}s()})})();
+</script>
+</body>
+</html>
