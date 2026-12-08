@@ -34,10 +34,19 @@ Stop here until all four are available.
 
 Notes:
 
-- The Apify MCP server only exposes the actors it was configured with. If you see only generic tools
-  (`rag-web-browser`, `web-fetch`...), the social scrapers are not there: either the user adds them to their Apify
-  MCP configuration at https://mcp.apify.com (actors listed in `references/apify.md`), or use `APIFY_TOKEN` with
-  `scripts/apify-run.mjs`.
+- The Apify MCP server only exposes the actors named in its URL. If you see only generic tools (`rag-web-browser`,
+  `web-fetch`...), the social scrapers are not there. The user connects the server with this URL (sign-in by OAuth,
+  no token to copy):
+
+  ```
+  https://mcp.apify.com/?tools=actors,docs,apify/web-search,apify/web-fetch,apify/instagram-profile-scraper,apify/instagram-scraper,clockworks/tiktok-scraper,clockworks/tiktok-profile-scraper,compass/crawler-google-places
+  ```
+
+  - claude.ai, Claude Desktop and Claude Code signed in with the same account: Settings → Connectors → Add custom
+    connector → name "Apify", this URL → Add → Connect. Disable any other Apify connector so tools aren't doubled.
+  - Claude Code only: `claude mcp add apify "<URL>" -t http -s user`, then `/mcp` → apify → Authenticate.
+
+  Otherwise use `APIFY_TOKEN` with `scripts/apify-run.mjs`.
 - Never ask the user to paste a token into the chat. Tell them where to set it (an environment variable, `gh auth
   login`, `vercel login`, or the connector settings).
 - On Windows, run the scripts from Git Bash or PowerShell with `node`; they have no shell-specific parts.

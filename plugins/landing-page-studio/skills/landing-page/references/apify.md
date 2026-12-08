@@ -5,7 +5,8 @@ Goal: the business's **own** photos, words and facts, so the page looks like the
 ## How to run actors
 
 1. **Apify MCP tools**, if this session has a tool for the actor (e.g. a name containing
-   `instagram-profile-scraper`). Fetch its details first to confirm the input schema.
+   `instagram-profile-scraper`, or the generic `call-actor`). Fetch its details first to confirm the input schema.
+   The server URL that enables every actor below is in `preflight.md`.
 2. Otherwise **the API** with `APIFY_TOKEN` set in the environment:
 
    ```bash
